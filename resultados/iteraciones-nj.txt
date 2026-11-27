@@ -1,0 +1,64 @@
+Matriz de entrada: C:\Users\Sofía\Downloads\practica-nj\practica-nj\proporcionado\distancias.csv
+Taxones: Homo sapiens, Pan troglodytes, Gorilla gorilla, Pongo pygmaeus, Hylobates lar
+
+=== Paso 1 (n = 5) ===
+Distancias:
+                   Homo sapie Pan troglo Gorilla go Pongo pygm Hylobates 
+Homo sapiens                —    0.08690    0.10895    0.14462    0.14916
+Pan troglodytes       0.08690          —    0.10052    0.14332    0.15499
+Gorilla gorilla       0.10895    0.10052          —    0.15110    0.14462
+Pongo pygmaeus        0.14462    0.14332    0.15110          —    0.15305
+Hylobates lar         0.14916    0.15499    0.14462    0.15305          —
+
+r(i): Homo sapiens = 0.48962; Pan troglodytes = 0.48573; Gorilla gorilla = 0.50519; Pongo pygmaeus = 0.59209; Hylobates lar = 0.60182
+
+Matriz Q:
+                   Homo sapie Pan troglo Gorilla go Pongo pygm Hylobates 
+Homo sapiens                —   -0.71466   -0.66796   -0.64786   -0.64397
+Pan troglodytes      -0.71466          —   -0.68936   -0.64786   -0.62257
+Gorilla gorilla      -0.66796   -0.68936          —   -0.64397   -0.67315
+Pongo pygmaeus       -0.64786   -0.64786   -0.64397          —   -0.73476
+Hylobates lar        -0.64397   -0.62257   -0.67315   -0.73476          —
+
+Par elegido: Hylobates lar + Pongo pygmaeus  (Q = -0.734760)
+Ramas: L(Hylobates lar, U1) = 0.078145;  L(Pongo pygmaeus, U1) = 0.074903
+Distancias al nuevo nodo: d(U1, Homo sapiens) = 0.070363; d(U1, Pan troglodytes) = 0.072633; d(U1, Gorilla gorilla) = 0.071336
+
+=== Paso 2 (n = 4) ===
+Distancias:
+                   Homo sapie Pan troglo Gorilla go         U1
+Homo sapiens                —    0.08690    0.10895    0.07036
+Pan troglodytes       0.08690          —    0.10052    0.07263
+Gorilla gorilla       0.10895    0.10052          —    0.07134
+U1                    0.07036    0.07263    0.07134          —
+
+r(i): Homo sapiens = 0.26621; Pan troglodytes = 0.26005; Gorilla gorilla = 0.28080; U1 = 0.21433
+
+Matriz Q:
+                   Homo sapie Pan troglo Gorilla go         U1
+Homo sapiens                —   -0.35246   -0.32912   -0.33982
+Pan troglodytes      -0.35246          —   -0.33982   -0.32912
+Gorilla gorilla      -0.32912   -0.33982          —   -0.35246
+U1                   -0.33982   -0.32912   -0.35246          —
+
+Par elegido: Gorilla gorilla + U1  (Q = -0.352464)   [empate en Q con: Homo sapiens + Pan troglodytes; se elige el primero en orden alfabético]
+Ramas: L(Gorilla gorilla, U2) = 0.052286;  L(U1, U2) = 0.019050
+Distancias al nuevo nodo: d(U2, Homo sapiens) = 0.053988; d(U2, Pan troglodytes) = 0.050908
+
+=== Unión final (3 nodos) ===
+L(Homo sapiens, centro) = 0.044990; L(Pan troglodytes, centro) = 0.041910; L(U2, centro) = 0.008998
+
+Newick: (Homo_sapiens:0.044990272,Pan_troglodytes:0.041909858,(Gorilla_gorilla:0.052285992,(Hylobates_lar:0.078145266,Pongo_pygmaeus:0.074902724):0.019049935):0.008998054);
+
+Distancia en el árbol - distancia p de la matriz:
+  Homo sapiens - Pan troglodytes: +0.000000
+  Homo sapiens - Gorilla gorilla: -0.002675
+  Homo sapiens - Pongo pygmaeus: +0.003324
+  Homo sapiens - Hylobates lar: +0.002027
+  Pan troglodytes - Gorilla gorilla: +0.002675
+  Pan troglodytes - Pongo pygmaeus: +0.001540
+  Pan troglodytes - Hylobates lar: -0.006890
+  Gorilla gorilla - Pongo pygmaeus: -0.004864
+  Gorilla gorilla - Hylobates lar: +0.004864
+  Pongo pygmaeus - Hylobates lar: +0.000000
+Error máximo: 0.006890

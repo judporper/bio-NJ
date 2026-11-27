@@ -1,0 +1,30 @@
+=== 1. Contraste con Biopython (DistanceTreeConstructor.nj) ===
+
+--- COX1 ---
+Newick propio:     (Homo_sapiens:0.044990272,Pan_troglodytes:0.041909858,(Gorilla_gorilla:0.052285992,(Hylobates_lar:0.078145266,Pongo_pygmaeus:0.074902724):0.019049935):0.008998054):0;
+Newick Biopython:  (((Hylobates_lar:0.078145266,Pongo_pygmaeus:0.074902724)Inner1:0.019049935,Gorilla_gorilla:0.052285992)Inner2:0.0089980544,Pan_troglodytes:0.041909858,Homo_sapiens:0.044990272)Inner3:0;
+Misma topología (biparticiones): sí
+Máxima diferencia en longitudes de rama: 3.75e-10
+
+--- Prueba 5 taxones ---
+Newick propio:     (d:2,e:1,((a:2,b:3):3,c:4):2):0;
+Newick Biopython:  (((a:2,b:3)Inner1:3,c:4)Inner2:2,d:2,e:1)Inner3:0;
+Misma topología (biparticiones): sí
+Máxima diferencia en longitudes de rama: 0.00e+00
+
+=== 2. Comparación NJ – UPGMA (mismas distancias p) ===
+
+Newick UPGMA: ((((Homo_sapiens:0.043450065,Pan_troglodytes:0.043450065):0.008916991,Gorilla_gorilla:0.052367056):0.020806312,Pongo_pygmaeus:0.073173368):0.00205361,Hylobates_lar:0.075226978):0;
+Newick NJ:    (Homo_sapiens:0.044990272,Pan_troglodytes:0.041909858,(Gorilla_gorilla:0.052285992,(Hylobates_lar:0.078145266,Pongo_pygmaeus:0.074902724):0.019049935):0.008998054):0;
+
+Clados del árbol UPGMA enraizado: (Gorilla gorilla, Homo sapiens, Pan troglodytes, Pongo pygmaeus); (Gorilla gorilla, Homo sapiens, Pan troglodytes); (Homo sapiens, Pan troglodytes)
+Biparticiones UPGMA (sin raíz): {Hylobates lar, Pongo pygmaeus}; {Homo sapiens, Pan troglodytes}
+Biparticiones NJ:               {Homo sapiens, Pan troglodytes}; {Hylobates lar, Pongo pygmaeus}
+Misma topología sin raíz: sí
+
+Profundidad raíz–hoja en UPGMA: Homo sapiens = 0.075227; Pan troglodytes = 0.075227; Gorilla gorilla = 0.075227; Pongo pygmaeus = 0.075227; Hylobates lar = 0.075227
+  (diferencia máxima 0.0e+00: árbol ultramétrico)
+
+Longitud total: UPGMA = 0.319444; NJ = 0.320282
+Ajuste a la matriz p (suma de cuadrados): UPGMA = 1.334e-04; NJ = 1.266e-04
+Error máximo |d_árbol - d_p|:            UPGMA = 0.005837; NJ = 0.006890

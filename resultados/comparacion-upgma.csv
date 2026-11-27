@@ -1,0 +1,20 @@
+par,distancia_p,distancia_arbol_upgma,distancia_arbol_nj,error_upgma,error_nj
+Homo sapiens - Pan troglodytes,0.086900,0.086900,0.086900,+0.000000,-0.000000
+Homo sapiens - Gorilla gorilla,0.108949,0.104734,0.106274,-0.004215,-0.002675
+Homo sapiens - Pongo pygmaeus,0.144617,0.146347,0.147941,+0.001729,+0.003324
+Homo sapiens - Hylobates lar,0.149157,0.150454,0.151184,+0.001297,+0.002027
+Pan troglodytes - Gorilla gorilla,0.100519,0.104734,0.103194,+0.004215,+0.002675
+Pan troglodytes - Pongo pygmaeus,0.143320,0.146347,0.144861,+0.003026,+0.001540
+Pan troglodytes - Hylobates lar,0.154994,0.150454,0.148103,-0.004540,-0.006890
+Gorilla gorilla - Pongo pygmaeus,0.151102,0.146347,0.146239,-0.004756,-0.004864
+Gorilla gorilla - Hylobates lar,0.144617,0.150454,0.149481,+0.005837,+0.004864
+Pongo pygmaeus - Hylobates lar,0.153048,0.150454,0.153048,-0.002594,+0.000000
+
+rama,,upgma,nj
+Homo sapiens,,0.043450,0.044990
+Pan troglodytes,,0.043450,0.041910
+Gorilla gorilla,,0.052367,0.052286
+Pongo pygmaeus,,0.073173,0.074903
+Hylobates lar,,0.077281,0.078145
+"{Homo sapiens, Pan troglodytes}",,0.008917,0.008998
+"{Hylobates lar, Pongo pygmaeus}",,0.020806,0.019050

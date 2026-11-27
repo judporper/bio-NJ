@@ -1,0 +1,129 @@
+{
+  "matriz_entrada": "proporcionado\\distancias.csv",
+  "nombres": [
+    "Homo sapiens",
+    "Pan troglodytes",
+    "Gorilla gorilla",
+    "Pongo pygmaeus",
+    "Hylobates lar"
+  ],
+  "iteraciones": [
+    {
+      "paso": 1,
+      "n": 5,
+      "nodos": [
+        "Homo sapiens",
+        "Pan troglodytes",
+        "Gorilla gorilla",
+        "Pongo pygmaeus",
+        "Hylobates lar"
+      ],
+      "r": {
+        "Homo sapiens": 0.489623865,
+        "Pan troglodytes": 0.485732815,
+        "Gorilla gorilla": 0.505188067,
+        "Pongo pygmaeus": 0.592088197,
+        "Hylobates lar": 0.601815824
+      },
+      "distancias": {
+        "Homo sapiens|Pan troglodytes": 0.08690013,
+        "Gorilla gorilla|Homo sapiens": 0.108949416,
+        "Homo sapiens|Pongo pygmaeus": 0.14461738,
+        "Homo sapiens|Hylobates lar": 0.149156939,
+        "Gorilla gorilla|Pan troglodytes": 0.100518807,
+        "Pan troglodytes|Pongo pygmaeus": 0.143320363,
+        "Hylobates lar|Pan troglodytes": 0.154993515,
+        "Gorilla gorilla|Pongo pygmaeus": 0.151102464,
+        "Gorilla gorilla|Hylobates lar": 0.14461738,
+        "Hylobates lar|Pongo pygmaeus": 0.15304799
+      },
+      "Q": {
+        "Homo sapiens|Pan troglodytes": -0.71465629,
+        "Gorilla gorilla|Homo sapiens": -0.667963684,
+        "Homo sapiens|Pongo pygmaeus": -0.6478599220000001,
+        "Homo sapiens|Hylobates lar": -0.6439688720000001,
+        "Gorilla gorilla|Pan troglodytes": -0.6893644609999999,
+        "Pan troglodytes|Pongo pygmaeus": -0.647859923,
+        "Hylobates lar|Pan troglodytes": -0.622568094,
+        "Gorilla gorilla|Pongo pygmaeus": -0.6439688720000001,
+        "Gorilla gorilla|Hylobates lar": -0.673151751,
+        "Hylobates lar|Pongo pygmaeus": -0.7347600510000001
+      },
+      "par": [
+        "Hylobates lar",
+        "Pongo pygmaeus"
+      ],
+      "Q_min": -0.7347600510000001,
+      "rama_a": 0.07814526616666666,
+      "rama_b": 0.07490272383333334,
+      "nuevo": "U1",
+      "nuevas_distancias": {
+        "Homo sapiens": 0.07036316449999998,
+        "Pan troglodytes": 0.07263294399999999,
+        "Gorilla gorilla": 0.07133592699999998
+      },
+      "empatados": []
+    },
+    {
+      "paso": 2,
+      "n": 4,
+      "nodos": [
+        "Homo sapiens",
+        "Pan troglodytes",
+        "Gorilla gorilla",
+        "U1"
+      ],
+      "r": {
+        "Homo sapiens": 0.26621271049999995,
+        "Pan troglodytes": 0.260051881,
+        "Gorilla gorilla": 0.28080415,
+        "U1": 0.21433203549999996
+      },
+      "distancias": {
+        "Homo sapiens|Pan troglodytes": 0.08690013,
+        "Gorilla gorilla|Homo sapiens": 0.108949416,
+        "Homo sapiens|U1": 0.07036316449999998,
+        "Gorilla gorilla|Pan troglodytes": 0.100518807,
+        "Pan troglodytes|U1": 0.07263294399999999,
+        "Gorilla gorilla|U1": 0.07133592699999998
+      },
+      "Q": {
+        "Homo sapiens|Pan troglodytes": -0.3524643314999999,
+        "Gorilla gorilla|Homo sapiens": -0.32911802849999994,
+        "Homo sapiens|U1": -0.33981841699999993,
+        "Gorilla gorilla|Pan troglodytes": -0.33981841699999993,
+        "Pan troglodytes|U1": -0.32911802849999994,
+        "Gorilla gorilla|U1": -0.3524643315
+      },
+      "par": [
+        "Gorilla gorilla",
+        "U1"
+      ],
+      "Q_min": -0.3524643315,
+      "rama_a": 0.05228599212499999,
+      "rama_b": 0.019049934874999987,
+      "nuevo": "U2",
+      "nuevas_distancias": {
+        "Homo sapiens": 0.05398832675,
+        "Pan troglodytes": 0.05090791200000001
+      },
+      "empatados": [
+        [
+          "Gorilla gorilla",
+          "U1"
+        ],
+        [
+          "Homo sapiens",
+          "Pan troglodytes"
+        ]
+      ]
+    }
+  ],
+  "union_final": {
+    "Homo sapiens": 0.044990272375,
+    "Pan troglodytes": 0.041909857625000005,
+    "U2": 0.008998054375000002
+  },
+  "newick": "(Homo_sapiens:0.044990272,Pan_troglodytes:0.041909858,(Gorilla_gorilla:0.052285992,(Hylobates_lar:0.078145266,Pongo_pygmaeus:0.074902724):0.019049935):0.008998054);",
+  "error_maximo_arbol_vs_matriz": 0.0068904019583333476
+}

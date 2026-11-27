@@ -1,0 +1,15 @@
+matriz,tipo_rama,rama,propio,biopython,diferencia
+COX1,terminal,Homo sapiens,0.044990272,0.044990272,-3.75e-10
+COX1,terminal,Pan troglodytes,0.041909858,0.041909858,+3.75e-10
+COX1,terminal,Gorilla gorilla,0.052285992,0.052285992,-1.25e-10
+COX1,terminal,Pongo pygmaeus,0.074902724,0.074902724,+1.67e-10
+COX1,terminal,Hylobates lar,0.078145266,0.078145266,-1.67e-10
+COX1,interna,"{Homo sapiens, Pan troglodytes}",0.008998054,0.008998054,-3.75e-10
+COX1,interna,"{Hylobates lar, Pongo pygmaeus}",0.019049935,0.019049935,+1.25e-10
+Prueba 5 taxones,terminal,a,2.000000000,2.000000000,+0.00e+00
+Prueba 5 taxones,terminal,b,3.000000000,3.000000000,+0.00e+00
+Prueba 5 taxones,terminal,c,4.000000000,4.000000000,+0.00e+00
+Prueba 5 taxones,terminal,d,2.000000000,2.000000000,+0.00e+00
+Prueba 5 taxones,terminal,e,1.000000000,1.000000000,+0.00e+00
+Prueba 5 taxones,interna,"{d, e}",2.000000000,2.000000000,+0.00e+00
+Prueba 5 taxones,interna,"{c, d, e}",3.000000000,3.000000000,+0.00e+00

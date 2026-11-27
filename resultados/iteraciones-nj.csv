@@ -1,0 +1,4 @@
+paso,n,nodo_A,nodo_B,Q_minimo,rama_A,rama_B,nuevo_nodo,nuevas_distancias
+1,5,Hylobates lar,Pongo pygmaeus,-0.734760051,0.078145266,0.074902724,U1,Homo sapiens=0.070363164; Pan troglodytes=0.072632944; Gorilla gorilla=0.071335927
+2,4,Gorilla gorilla,U1,-0.352464332,0.052285992,0.019049935,U2,Homo sapiens=0.053988327; Pan troglodytes=0.050907912
+final,3,,,,,,centro,rama_Homo sapiens=0.044990272; rama_Pan troglodytes=0.041909858; rama_U2=0.008998054
